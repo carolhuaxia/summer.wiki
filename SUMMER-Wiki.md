@@ -1,7 +1,10 @@
 ## Welcome to the summer wiki!
 SUMMER is an integrated pipeline for holistic human genomic variations detections via nanopore sequencing.
+
 Overview
+
 Long-read sequencing has flourished and boomed in recent years for deciphering complex genetic problems in human. The pipeline SUMMER incorporates critical softwares in ONT long-read sequencing to provide a handy pathway detecting and annoting possible pathogenic structural variations, dynamic mutations as well as mobile elements, etc. This would promote the clinical understanding of ONT long-read sequencing.
+
 All softwares intergrated in SUMMER are also pushed in the docker container, users can also feel free to achieve self-defined functions.
 ![image](https://github.com/carolhuaxia/summer/assets/54387977/68088934-e54f-4a6a-aa3d-0980a2378a31)
 <img width="1574" alt="1720082904595" src="https://github.com/carolhuaxia/summer/assets/54387977/b392b7ef-25f5-467f-961e-fa7a50a7cb1b">
