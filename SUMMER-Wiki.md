@@ -9,78 +9,78 @@ All softwares intergrated in SUMMER are also pushed in the docker container, use
 ![image](https://github.com/carolhuaxia/summer/assets/54387977/68088934-e54f-4a6a-aa3d-0980a2378a31)
 <img width="1574" alt="1720082904595" src="https://github.com/carolhuaxia/summer/assets/54387977/b392b7ef-25f5-467f-961e-fa7a50a7cb1b">
 ## Softwares and versions
-* Software version information:
-* Clair3
+
+Clair3
 
 Clair3 v1.0.8
 
 Conda environment: clair3 Dir:/opt/conda/envs/clair3/bin/run_clair3.sh
 
-* Minimap2
+Minimap2
 
- Minimap2 v2.27-r1193 
+Minimap2 v2.27-r1193 
 
- Conda environment: base Dir:/opt/minimap2/minimap2
+Conda environment: base Dir:/opt/minimap2/minimap2
 
-* Samtools
+Samtools
 
- Samtools v1.15.1
+Samtools v1.15.1
 
- Conda environment:base Dir:/opt/conda/bin/samtools
+Conda environment:base Dir:/opt/conda/bin/samtools
 
-* Sniffles2
+Sniffles2
 
- Sniffles2 Version 2.3.3
+Sniffles2 Version 2.3.3
 
- Conda environment:sniffles Dir:/opt/conda/envs/sniffles/bin/sniffles
+Conda environment:sniffles Dir:/opt/conda/envs/sniffles/bin/sniffles
 
-* CuteSV
+CuteSV
 
- CuteSV 2.1.1 
+CuteSV 2.1.1 
 
- Conda environment:cutesv Dir:/opt/conda/envs/cutesv/bin/cuteSV
+Conda environment:cutesv Dir:/opt/conda/envs/cutesv/bin/cuteSV
 
-* Svim
+Svim
 
- Svim 2.0.0
+Svim 2.0.0
 
- Conda environment:svim Dir:/opt/conda/envs/svim/bin/svim
+Conda environment:svim Dir:/opt/conda/envs/svim/bin/svim
 
-* CombiSV
+CombiSV
 
- CombiSV2.2
+CombiSV2.2
 
- Conda environment:base Dir:/opt/combiSV/combiSV2.2.pl
+Conda environment:base Dir:/opt/combiSV/combiSV2.2.pl
 
-* Openjdk
+Openjdk
 
- Path:/opt/jdk-17.0.9/bin/java
+Path:/opt/jdk-17.0.9/bin/java
 
-* Svanna
+Svanna
 
- Svanna 1.0.4
+Svanna 1.0.4
 
- Java environment:/opt/jdk-17.0.9/bin/java -jar Dir:/opt/svanna-cli-1.0.4/svanna-cli-1.0.4.jar
+Java environment:/opt/jdk-17.0.9/bin/java -jar Dir:/opt/svanna-cli-1.0.4/svanna-cli-1.0.4.jar
 
- Data dir:/opt/svanna-cli-1.0.4/svanna-data
+Data dir:/opt/svanna-cli-1.0.4/svanna-data
 
-* Tldr
+Tldr
 
- Tldr 1.2.2
+Tldr 1.2.2
 
- Conda environment:tldr Dir:/opt/tldr/tldr/tldr
+Conda environment:tldr Dir:/opt/tldr/tldr/tldr
 
-* PanDepth
+PanDepth
 
- Pandepthv2.25
+Pandepthv2.25
 
- Conda environment:base Dir:/opt/PanDepth/pandepth
+Conda environment:base Dir:/opt/PanDepth/pandepth
 
-* Straglr
+Straglr
 
- Straglr v1.4.4
+Straglr v1.4.4
 
- Conda environmet:straglr Dir:/opt/conda/envs/straglr/bin/straglr-genotype
+Conda environmet:straglr Dir:/opt/conda/envs/straglr/bin/straglr-genotype
 
 ## Installation
 
