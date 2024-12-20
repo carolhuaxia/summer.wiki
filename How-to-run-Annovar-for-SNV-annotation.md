@@ -81,3 +81,4 @@ perl table_annovar.pl {workdir/sample} \
   -xref example/gene_xref.txt \
   -remove -nastring . -csvout -polish
 ```
+True annotation examples see: https://app.gitbook.com/o/LiQLLce8LXtOxTcHrlpk/s/dQ76yB5LGAAU2mAgLM5O/further/example-of-annotsv-and-annovar
