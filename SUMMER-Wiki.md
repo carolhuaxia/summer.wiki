@@ -109,6 +109,8 @@ Conda environmet:straglr Dir:/opt/conda/envs/straglr/bin/straglr-genotype
 
 `singularity exec summer.sif bash`
 
+Then for singularity usage details, see: https://pku-edu.gitbook.io/summer-pipeline-for-long-read-sequencing/getting-started/singularity-user-guide
+
 ## Basic usage(required):
 
 `summer --MODE -i <INPUTDIR> -s <SAMPLEFILE> -o <OUTDIR> -rd <REFDIR> -r <REFFILE> -x {male,female} `
